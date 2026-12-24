@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cultural Fest Registration</title>
+</head>
+<body>
+    <h1>Rang Tarang 2027 - Registration</h1>
+    <p>Rang Tarang is our college cultural festival with singing, dancing and drama competitions.</p>
+    <hr>
+
+    <form>
+        <label for="pname">Participant Name:</label><br>
+        <input type="text" id="pname" name="pname" required><br><br>
+
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" name="email" required><br><br>
+
+        <label for="phone">Phone Number:</label><br>
+        <input type="tel" id="phone" name="phone" pattern="[0-9]{10}"
+               title="Enter a 10-digit number" required><br><br>
+
+        <label for="dob">Date of Birth:</label><br>
+        <input type="date" id="dob" name="dob" required><br><br>
+
+        <p>Event Category:</p>
+        <input type="radio" id="singing" name="category" value="singing" required>
+        <label for="singing">Singing</label><br>
+        <input type="radio" id="dance" name="category" value="dance">
+        <label for="dance">Dance</label><br>
+        <input type="radio" id="drama" name="category" value="drama">
+        <label for="drama">Drama</label><br><br>
+
+        <input type="checkbox" id="terms" name="terms" required>
+        <label for="terms">I accept the event terms and conditions</label><br><br>
+
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+    </form>
+</body>
+</html>
