@@ -1,0 +1,40 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eef3f8;
+    color: #222;
+    margin: 0;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    color: #1a4d80;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+}
+
+section {
+    background-color: white;
+    border: 2px solid #1a4d80;
+    border-radius: 8px;
+    margin: 10px;
+    padding: 20px;
+    width: 30%;
+}
+
+section:hover {
+    background-color: #fff4cc;
+    border-color: orange;
+}
+
+@media (max-width: 600px) {
+    .container {
+        flex-direction: column;
+    }
+    section {
+        width: auto;
+    }
+}
